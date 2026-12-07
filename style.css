@@ -67,7 +67,10 @@ body {
 #element {
   color: rgb(239, 14, 239);
 }
-
+.accordion{
+  height: auto;
+  overflow: visible;
+}
 .accordion-item{
     height: auto;
     display: grid;
@@ -87,6 +90,7 @@ body {
 .accordion-content {
   transition: max-height 0.4s ease, padding 0.4s ease;
   padding: 0 10px;
+  display: block;
   overflow: hidden;
   background-color: transparent;
   color: rgba(255, 255, 255, 0.6);
@@ -100,6 +104,9 @@ body {
   text-decoration: none;
   color: white;
   padding: 0 10px;
+}
+.accordion-content .hide{
+  color: transparent;
 }
 .acc-head{
   display: flex;

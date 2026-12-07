@@ -9,7 +9,7 @@ accordionHeaders.forEach((header) => {
         accordionContents.forEach((content) => {
             if (content !== accordionContent){
                 content.classList.remove("active");
-                content.style.maxHeight = "0";
+                content.style.maxHeight = "0px";
             }
         });
         accordionContent.classList.toggle("active");
@@ -17,7 +17,7 @@ accordionHeaders.forEach((header) => {
         if (accordionContent.classList.contains("active")) {
             accordionContent.style.maxHeight = accordionContent.scrollHeight + "px";
         } else{
-            accordionContent.style.maxHeight = "0";
+            accordionContent.style.maxHeight = "0px";
         }
     });
 });
